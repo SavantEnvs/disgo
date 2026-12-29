@@ -1,0 +1,9 @@
+project: savantenvs/disgo
+target: gateway-message
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gateway-message/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/gateway-message
+    libfuzzer: true
+    timeout: 10

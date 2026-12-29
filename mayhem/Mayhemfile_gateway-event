@@ -1,0 +1,9 @@
+project: savantenvs/disgo
+target: gateway-event
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gateway-event/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/gateway-event
+    libfuzzer: true
+    timeout: 10
